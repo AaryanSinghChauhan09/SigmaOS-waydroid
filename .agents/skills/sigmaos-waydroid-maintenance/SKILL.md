@@ -1,6 +1,6 @@
 ---
 name: sigmaos-waydroid-maintenance
-description: Maintain SigmaOS-waydroid (container): Android container session manager: configuration, bind-mount planning, and property management for SigmaOS
+description: "Maintain SigmaOS-waydroid (container): Android container session manager: configuration, bind-mount planning, and property management for SigmaOS"
 ---
 
 # SigmaOS-waydroid Maintenance & Parity Skill
