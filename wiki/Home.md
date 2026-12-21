@@ -4,7 +4,7 @@ Android container session manager: configuration, bind-mount planning, and prope
 
 ## Overview
 
-`SigmaOS-waydroid` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-waydroid` — Android container session manager: configuration, bind-mount planning, and property management for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
