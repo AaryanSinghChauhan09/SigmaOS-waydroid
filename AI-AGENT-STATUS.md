@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-waydroid
 - **Description:** Android container session manager: configuration, bind-mount planning, and property management for SigmaOS
-- **Implementation:** Rust crate — 1 source file(s), ~391 LOC
+- **Implementation:** Rust — 1 source file(s), ~391 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs(readme): document real surface honestly (2026-12-21)
