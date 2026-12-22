@@ -6,7 +6,7 @@ Android container session manager: configuration, bind-mount planning, and prope
 
 SigmaOS-waydroid is a SigmaOS component. **Kind:** service · **Category:** container
 
-**Provides:** `android-runtime` `container-sessions`
+**Provides:** `android-runtime`, `container-sessions`
 
 **Depends on:** (none)
 
