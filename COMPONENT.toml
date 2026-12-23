@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-waydroid"
+name = "SigmaOS-waydroid"
 kind = "service"
 version = "0.1.0"
 format = "cargo"
